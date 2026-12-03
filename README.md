@@ -230,5 +230,5 @@ By combining Python, SQL Server, Tableau, and Power BI, the project transforms 1
 ---
 
 **Project:** Uber Ride Analysis – Round 5 (2026)  
-**Domain:** Data Analytics & Business Intelligence  
+**Track:** Professional Data Analytics 
 **Tools:** Python | SQL Server | Tableau | Power BI
