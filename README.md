@@ -213,11 +213,7 @@ Additional business intelligence dashboards are developed to provide interactive
 
 The repository contains the project materials and deliverables, including:
 - Data Source : https://www.kaggle.com/datasets/yashdevladdha/uber-ride-analytics-dashboard
-- Python notebooks and scripts for preprocessing, cleaning, EDA, and statistical analysis.
-- SQL scripts for database creation, Star Schema development, and analytical queries.
-- Tableau workbook containing the interactive dashboards.
-- Power BI reports and related project files.
-- Project documentation and presentation materials.
+- Drive link contains all project files : https://drive.google.com/drive/folders/1lqxKXeR_dr_S-0P7bqzfnaKATpC60KJ7?usp=sharing
 
 ---
 
