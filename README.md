@@ -212,11 +212,11 @@ Additional business intelligence dashboards are developed to provide interactive
 ## 📁 Project Files
 
 The repository contains the project materials including:
-Python file
-SQL file
-Tableau file
-PowerBi file 
-Streamlit file
+Python,
+SQL,
+Tableau,
+PowerBi, and
+Streamlit files
 
 - Data Source : https://www.kaggle.com/datasets/yashdevladdha/uber-ride-analytics-dashboard
 - Drive link contains all project files : https://drive.google.com/drive/folders/1lqxKXeR_dr_S-0P7bqzfnaKATpC60KJ7?usp=sharing
