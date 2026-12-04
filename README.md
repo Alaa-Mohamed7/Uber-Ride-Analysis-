@@ -201,11 +201,11 @@ Additional business intelligence dashboards are developed to provide interactive
 
 | Team Member | Role | Responsibilities |
 |---|---|---|
-| Alaa Mohammad Taher | Team Leader | Python preprocessing, cleaning, descriptive statistics, Tableau Overview Dashboard, and Booking Success Analysis Dashboard |
-| Mennatullah Mohammad Ahmad | Team Member | Inferential statistics, EDA, insights, and Experience & Pricing Dashboard |
-| David Emil | Team Member | Data preprocessing, insights, and dashboard development |
-| Zeyad Mohammad | Team Member | SQL insights queries, insights, and dashboard development |
-| Alhassan Mohammad | Team Member | SQL database schema development (Star Schema) and Cancellation Analysis Dashboard |
+| Alaa Mohammad Taher | Team Leader | Python preprocessing, cleaning, descriptive statistics in python, Tableau Overview Dashboard, and Booking Success Analysis Dashboard |
+| Mennatullah Mohammad Ahmad | Team Member | Inferential statistics, EDA, insights in python, and Experience & Pricing Dashboard in tableau |
+| David Emil | Team Member | Data preprocessing in SQL, insights, and dashboard development in powerbi |
+| Zeyad Mohammad | Team Member | SQL insights queries, insights, and dashboard development in powerbi |
+| Alhassan Mohammad | Team Member | SQL database schema development (Star Schema) and Cancellation Analysis Dashboard in tableau |
 
 ---
 
