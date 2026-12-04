@@ -222,32 +222,6 @@ Streamlit files
 - Drive link contains all project files : https://drive.google.com/drive/folders/1lqxKXeR_dr_S-0P7bqzfnaKATpC60KJ7?usp=sharing
 
 ---
-## Project Repository Structure
-
-Uber-Ride-Analysis/
-│
-├── Python/
-│   └── Uber_Rides_Proj_Visuals...
-│
-├── SQL/
-│   ├── Diagram.png
-│   └── UberNCR_Full_Project_2...
-│
-├── Tableau/
-│   └── Final_Version_Uberproj.t...
-│
-├── PowerBI/
-│   └── Uber.pbip
-│
-├── Streamlit/
-│   └── app.py
-│
-├── Presentation/
-│   └── Uber Ride Analysis.pptx
-│
-└── README.md
-
-
 ## 🚀 Project Outcome
 
 This project demonstrates an end-to-end data analytics workflow, from raw data investigation and preprocessing to database development, statistical analysis, and interactive business intelligence dashboards.
